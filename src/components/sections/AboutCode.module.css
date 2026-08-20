@@ -1,0 +1,114 @@
+.terminal {
+  width: 100%;
+  height: 100%;
+  background-color: var(--cream-50);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--cream-200);
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+}
+
+.header {
+  background-color: var(--cream-100);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--cream-200);
+}
+
+.buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.title {
+  margin: 0 auto;
+  color: var(--slate-500);
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.codeBody {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.codeBody::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.3;
+  background-image: radial-gradient(var(--amber-300) 1px, transparent 1px);
+  background-size: 30px 30px;
+  pointer-events: none;
+}
+
+.line {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.lineNumber {
+  color: var(--slate-400);
+  user-select: none;
+  min-width: 1.5rem;
+  text-align: right;
+  font-size: 0.85rem;
+}
+
+.codeText {
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  display: inline-block;
+}
+
+.output {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: var(--cream-100);
+  border-radius: 8px;
+  border: 1px solid var(--amber-200);
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.05);
+}
+
+.outputHeader {
+  color: var(--slate-500);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.outputText {
+  color: var(--slate-800);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .codeBody {
+    padding: 1rem;
+  }
+  .line {
+    gap: 1rem;
+  }
+  .codeText, .lineNumber {
+    font-size: 0.75rem;
+  }
+}

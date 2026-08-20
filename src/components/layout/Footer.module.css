@@ -1,0 +1,51 @@
+.footer {
+  background-color: var(--slate-900);
+  border-top: 1px solid var(--slate-800);
+  padding: 3rem 0;
+  color: #fff;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  color: #fff;
+}
+
+.title {
+  color: var(--amber-500);
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.link {
+  color: var(--slate-400);
+  transition: color var(--transition-fast);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.link:hover {
+  color: #fff;
+}
+
+.copyright {
+  color: var(--slate-500);
+  font-size: 0.85rem;
+}

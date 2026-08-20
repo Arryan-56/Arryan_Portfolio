@@ -1,0 +1,63 @@
+ARRYAN MUHAMMAD
+Aspiring AI/ML Engineer  |  BS Artificial Intelligence  |  Bahria University, Islamabad
++92 344 1981128  |  arryankhan724@gmail.com  |  Islamabad, Pakistan  |  
+LinkedIn
+  |  
+GitHub
+AI/ML OBJECTIVE
+Passionate BS AI student (Semester 4, CGPA 3.4/4.0) with hands-on experience in AI algorithms, data analysis pipelines, and real-world software development. Built AI-powered games using Minimax & Alpha-Beta Pruning, data-driven systems with Python/Pandas/Matplotlib, and full-stack web platforms. Seeking an AI/ML internship to contribute to intelligent systems development.
+CORE AI/ML SKILLS
+ML / AI:
+TensorFlow, NumPy, Pandas, Matplotlib, Minimax Algorithm, Alpha-Beta Pruning, Heuristic Evaluation
+Languages:
+Python (Primary), C++, SQL, JavaScript, Prolog, HTML, CSS
+Data Tools:
+Google Colab, Jupyter Notebook, CSV Processing, SQLite, MongoDB, Data Visualization
+Web & Dev:
+React, Node.js, Express.js, REST APIs, Chrome Extensions API, Git, GitHub, VS Code
+AI/ML PROJECTS
+AI-Powered Connect-4 Game
+	Python · Pygame · Minimax · Alpha-Beta Pruning | 2025
+Developed a Human vs AI game implementing Minimax algorithm with Alpha-Beta Pruning; engineered custom heuristic board evaluation for intelligent positional assessment and win/draw detection.
+GitHub: 
+github.com/Arryan-56/Connector4u
+Space Shooter — Data-Driven AI Game Analysis
+	Python · Pygame · Pandas · Matplotlib | 2025
+Built a 2D shooter with real-time data collection pipeline (CSV logging), player behavioral analysis, and Matplotlib visualization; demonstrates practical ML data pipeline skills.
+GitHub: 
+github.com/Arryan-56/GameProject-Pygame
+AI Chatbot Safety Research — Project Leader
+	Research & Awareness | 2025
+Led team research on psychological/social impact of AI chatbots; produced a structured safety guide for Pakistani senior citizens — demonstrates AI ethics awareness and research methodology.
+OTHER TECHNICAL PROJECTS
+BU Portal Notifier — Chrome Extension
+	JavaScript · HTML · CSS · Chrome API | 2026
+Engineered a real-time LMS notification extension for Bahria University students using background service workers, chrome.alarms, and Manifest V3.
+Marble Inventory System — DMS
+	Python · SQLite · Matplotlib | 2026
+Desktop DMS with advanced SQL (JOINs, GROUP BY, Subqueries) and Matplotlib analytics dashboards for a marble business. Submitted to Dr. Faryal Nosheen, BU.
+COAL — College Opportunities Platform
+	React · Node.js · MongoDB · Tailwind | 2025
+Full-stack MERN platform for student scholarship/internship discovery with smart search, application tracker, and RESTful API integration.
+EDUCATION
+BS Artificial Intelligence — Bahria University, Islamabad
+	2024–2028 | CGPA: 3.4/4.0
+Relevant Coursework: Machine Learning, AI, Data Structures, DBMS, OOP, Data Communication & Networking, COAL
+Intermediate ICS — Shawn Model H/S, D.I.Khan
+	2024 | 85%+
+Matric Science — Shawn Model H/S, D.I.Khan
+	2022 | 94%
+EXPERIENCE & CERTIFICATIONS
+Freelance Web Developer (2025–Present): Designed responsive portfolio & SEO websites for clients using HTML and CSS.
+Professional Networking for Career Growth — HP LIFE / HP Foundation | March 2026
+LEADERSHIP, ACTIVITIES & ACHIEVEMENTS
+AI Club Member — Bahria University (2024–Present) | AUREC 2026 Robotics Competition — Registered Participant.
+Research Project Leader — AI Chatbot psychological impact study & awareness guide for Pakistani senior citizens.
+🥈 2nd Position — Afaq Encyclopedia Competition (FSc 2024) | 94% Matric | 85%+ Intermediate.
+LANGUAGES & REFERENCES
+Urdu
+ – Native     
+English
+ – Professional Working Proficiency     
+References:
+ Available upon request
